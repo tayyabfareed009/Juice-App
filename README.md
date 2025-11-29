@@ -1,0 +1,2 @@
+# Juice App
+mongoDB used
